@@ -1,5 +1,3 @@
-# Resources
-
 - [Deployments](#deployments)
 - [Architecture](#architecture)
 - [Specifications](#specifications)
