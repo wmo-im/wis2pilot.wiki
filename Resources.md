@@ -16,7 +16,7 @@
 |           |    |     |         |       |
 |           |    |     |         |       |
 
-## Specifications
+# Specifications
 - WMO Core Metadata Profile 2 (WCMP2)
   - [document (DRAFT)](https://wmo-im.github.io/wcmp2)
   - [working area](https://github.com/wmo-im/wcmp2)
@@ -28,7 +28,7 @@
   - [document (DRAFT)](https://wmo-im.github.io/wis2-notification-message)
   - [working area](https://github.com/wmo-im/wis2-notification-message)
 
-## Software options
+# Software options
 
 (in alphabetical order)
 
