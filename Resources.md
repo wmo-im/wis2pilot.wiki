@@ -41,7 +41,7 @@
 | [mosquitto](https://mosquitto.org)|PubSub server/broker|MQTT|GB|
 | [OWSLib](https://github.com/geopython/OWSLib)|Decoder/client|WaterML||
 | [pygeometa](https://geopython.github.io/pygeometa)|Discovery metadata generation |WCMP2|GDC|
-| [pygeoapi](https://pygeoapi.io)|API server|GDC, OGC API|Replay API|
+| [pygeoapi](https://pygeoapi.io)|API server|OGC API|GDC, Replay API|
 | [pyoscar](https://github.com/wmo-cop/pyoscar)|Station metadata management|WIGOS WMDR||
 | [pywcmp](https://github.com/wmo-im/pywcmp)|Discovery metadata validation, KPIs|WCMP2|GDC|
 | [pywis-pubsub](https://github.com/wmo-im/pywis-pubsub) | Publish, Subscribe, Download | MQTT, GeoJSON |GB,GC|
