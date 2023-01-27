@@ -37,13 +37,14 @@
 
 |Technology |Function |Standards |Related WIS2 component|
 |---|---|---|---|
-| [csv2bufr](https://github.com/wmo-im/csv2bufr)|Encoder|BUFR4 ||
-| [ecCodes](https://confluence.ecmwf.int/display/ECC)|Data encoder/decoder|BUFR, GRIB||
-| [mosquitto](https://mosquitto.org)|PubSub server/broker|MQTT|GB|
+| [csv2bufr](https://github.com/wmo-im/csv2bufr)|Encoder|BUFR |Node|
+| [ecCodes](https://confluence.ecmwf.int/display/ECC)|Data encoder/decoder|BUFR, GRIB|Node|
+| [mosquitto](https://mosquitto.org)|PubSub server/broker|MQTT|Node,GB|
 | [OWSLib](https://github.com/geopython/OWSLib)|Decoder/client|WaterML||
 | [pygeometa](https://geopython.github.io/pygeometa)|Discovery metadata generation |WCMP2|GDC|
-| [pygeoapi](https://pygeoapi.io)|API server|OGC API|GDC, Replay API|
+| [pygeoapi](https://pygeoapi.io)|API server|OGC API|Node, GDC, Replay API|
 | [pyoscar](https://github.com/wmo-cop/pyoscar)|Station metadata management|WIGOS WMDR||
 | [pywcmp](https://github.com/wmo-im/pywcmp)|Discovery metadata validation, KPIs|WCMP2|GDC|
-| [pywis-pubsub](https://github.com/wmo-im/pywis-pubsub) | Publish, Subscribe, Download | MQTT, GeoJSON |GB,GC|
-| [wis2box](https://docs.wis2box.wis.wmo.int)|WIS2 Node reference implementation|WIS2 core (all)|GB,GC,GDC|
+| [pywis-pubsub](https://github.com/wmo-im/pywis-pubsub) | Publish, Subscribe, Download | MQTT, GeoJSON |Node,GB,GC|
+| [synop2bufr](https://github.com/wmo-im/synop2bufr) |Encoder|SYNOP,BUFR ||
+| [wis2box](https://docs.wis2box.wis.wmo.int)|WIS2 Node reference implementation|WIS2 core (all)|Node,GB,GC,GDC|
