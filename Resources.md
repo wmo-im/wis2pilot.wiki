@@ -25,6 +25,7 @@
   - [codelists](https://github.com/wmo-im/wcmp2-codelists)
   - KPIs (TBD)
 - WIS2 Topic hierarchy
+  - [codelists](https://github.com/wmo-im/wis2-topic-hierarchy/tree/main/topic-hierarchy)
   - [working area](https://github.com/wmo-im/wis2-topic-hierarchy)
 - WIS2 Notification message (WNM)
   - [document (DRAFT)](https://wmo-im.github.io/wis2-notification-message)
