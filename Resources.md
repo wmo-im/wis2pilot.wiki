@@ -1,7 +1,13 @@
+- [Documentation](#documentation)
 - [Deployments](#deployments)
 - [Architecture](#architecture)
 - [Specifications](#specifications)
 - [Software](#software)
+
+# Documentation
+- [Draft Manual on WIS Vol. 2](https://filecloud.wmo.int/share/s/zjkKPrJfSHeKqaV34GYTpA)
+- [Draft Guidance on technical specifications to WIS 2.0](https://wmoomm.sharepoint.com/:b:/s/wmocpdb/Edkm8sSYZvNEo9Ws1vXKyXgB1kwxvFHYTm3jcghTAOr_bA?e=T53JhC)
+- [WIS2 box documentation](https://docs.wis2box.wis.wmo.int/en/latest/)
 
 # Architecture
 
