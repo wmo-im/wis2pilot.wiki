@@ -30,7 +30,7 @@
   - [working area](https://github.com/wmo-im/wcmp2)
   - [codelists](https://github.com/wmo-im/wcmp2-codelists)
   - KPIs (TBD)
-- WIS2 Topic hierarchy
+- WIS2 Topic hierarchy (WTH)
   - [codelists](https://github.com/wmo-im/wis2-topic-hierarchy/tree/main/topic-hierarchy)
   - [working area](https://github.com/wmo-im/wis2-topic-hierarchy)
 - WIS2 Notification message (WNM)
