@@ -1,7 +1,7 @@
 - [Documentation](#documentation)
-- [Deployments](#deployments)
 - [Architecture](#architecture)
 - [Specifications](#specifications)
+- [Deployments](#deployments)
 - [Software](#software)
 
 # Documentation
