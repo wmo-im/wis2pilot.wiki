@@ -2,7 +2,7 @@
 - [Architecture](#architecture)
 - [Specifications](#specifications)
 - [Deployments](#deployments)
-- [Software](#software)
+- [Software](#software-options)
 
 # Documentation
 - [Draft Manual on WIS Vol. 2](https://wmoomm.sharepoint.com/:b:/s/wmocpdb/Ecznd0xuFBJDo8eNqWU-yigB9HUiZ56FkqMH1aLLNtG98g?e=AFk4rQ)
@@ -14,15 +14,6 @@
 <em>Note: architecture referenced from the <a href="https://github.com/wmo-im/wis2-guide">WIS2 Guide</a></em>
 
 <a href="https://github.com/wmo-im/wis2-guide/blob/main/guide/images/architecture/c4.container.png"><img alt="WIS2 C4 container diagram" src="https://github.com/wmo-im/wis2-guide/raw/main/guide/images/architecture/c4.container.png" width="800"/></a>
-
-## Deployments
-
-| Component | WP | URL | Contact | Notes |
-|-----------|----|-----|---------|-------|
-|Global Discovery Catalogue | WP3   |   https://api.weather.gc.ca/collections/wis2-discovery-metadata  | @tomkralidis        |       |
-|Replay API | TBD   |   https://api.weather.gc.ca/collections/wis2-notification-messages  | @tomkralidis        |       |
-|           |    |     |         |       |
-|           |    |     |         |       |
 
 # Specifications
 - WMO Core Metadata Profile 2 (WCMP2)
@@ -36,6 +27,16 @@
 - WIS2 Notification message (WNM)
   - [document (DRAFT)](https://wmo-im.github.io/wis2-notification-message)
   - [working area](https://github.com/wmo-im/wis2-notification-message)
+
+## Deployments
+
+| Component | WP | URL | Contact | Notes |
+|-----------|----|-----|---------|-------|
+|Global Discovery Catalogue | WP3   |   https://api.weather.gc.ca/collections/wis2-discovery-metadata  | @tomkralidis        |       |
+|Replay API | TBD   |   https://api.weather.gc.ca/collections/wis2-notification-messages  | @tomkralidis        |       |
+|           |    |     |         |       |
+|           |    |     |         |       |
+
 
 # Software options
 
