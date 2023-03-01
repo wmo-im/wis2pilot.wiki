@@ -1,5 +1,5 @@
 This page contains information about how WIS 2 Nodes participating in the pilot phase must be registered with the Secretariat and configured. These specifications are intended for the pilot phase only.
-Requirements designated _must_ are mandatory ,whereas those designated _may_ are optional. Upper-case spelling designates abstract WIS 2 components (such as WIS 2 Node), whereas lower-case spelling refers to technical components (broker, a MQTT instance).
+Requirements designated _must_ are mandatory, whereas those designated _may_ are optional. Upper-case spelling designates abstract WIS 2 components (such as WIS 2 Node), whereas lower-case spelling refers to technical components (broker, a MQTT instance).
 
 # Registration 
 
