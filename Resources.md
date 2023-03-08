@@ -27,7 +27,7 @@
 - WIS2 Notification message (WNM)
   - [document (DRAFT)](https://wmo-im.github.io/wis2-notification-message)
   - [working area](https://github.com/wmo-im/wis2-notification-message)
-- WIS2 Pilot-phase Specifications
+- WIS2 Pilot phase Specifications
   - [[WIS2 Node specifications|Technical-Specifications-for-WIS-2-Nodes-for-the-WIS-2-pilot-phase]]
   - [[WIS2 Infrastructure Node specifications|Technical-Specifications-for-WIS-2-Global-Infrastructure-Nodes-for-the-WIS-2-pilot-phase]]
 
