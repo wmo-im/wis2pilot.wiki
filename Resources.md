@@ -30,6 +30,9 @@
 - WIS2 Pilot phase Specifications
   - [[WIS2 Node specifications|Technical-Specifications-for-WIS-2-Nodes-for-the-WIS-2-pilot-phase]]
   - [[WIS2 Infrastructure Node specifications|Technical-Specifications-for-WIS-2-Global-Infrastructure-Nodes-for-the-WIS-2-pilot-phase]]
+  - [[WIS2 User specifications|Technical-Specifications-for-WIS-2-Users-for-the-WIS-2-pilot-phase]]
+
+
 
 ## Deployments
 
