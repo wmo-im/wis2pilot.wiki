@@ -40,7 +40,7 @@
 |-----------|----|-----|---------|-------|
 |Global Discovery Catalogue | WP3   |   https://api.weather.gc.ca/collections/wis2-discovery-metadata  | @tomkralidis        |       |
 |Replay API | TBD   |   https://api.weather.gc.ca/collections/wis2-notification-messages  | @tomkralidis        |       |
-|           |    |     |         |       |
+|Global Discovery Catalogue           |WP3    |http://gdc.wis.cma.cn     |    xuelei     |       |
 |           |    |     |         |       |
 
 
