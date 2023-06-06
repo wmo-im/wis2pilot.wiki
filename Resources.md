@@ -41,7 +41,9 @@
 |Global Discovery Catalogue | WP3   |   https://api.weather.gc.ca/collections/wis2-discovery-metadata  | @tomkralidis        |       |
 |Replay API | TBD   |   https://api.weather.gc.ca/collections/wis2-notification-messages  | @tomkralidis        |       |
 |Global Discovery Catalogue           |WP3    |http://gdc.wis.cma.cn     |    xuelei     |       |
-|           |    |     |         |       |
+|Global Broker           |WP1    | mqtt://everyone:everyone@globalbroker.meteo.fr:8883    | @golfvert        |       |
+|Global Broker           |WP1    | mqtt://everyone:everyone@gb.wis.cma.cn:8883    | xuelei        |       |
+
 
 
 # Software options
