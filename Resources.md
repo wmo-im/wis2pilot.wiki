@@ -65,3 +65,4 @@
 | [synop2bufr](https://github.com/wmo-im/synop2bufr) |Encoder|SYNOP,BUFR ||
 | [wis2box](https://docs.wis2box.wis.wmo.int)|WIS2 Node reference implementation|WIS2 core (all)|Node,GB,GC,GDC|
 | [wis2-gdc](https://github.com/wmo-im/wis2-gdc)|WIS2 Global Discovery Catalogue reference implementation|OGC API, WCMP2|GDC|
+| [WIS2-GlobalBroker-Redundancy](https://github.com/golfvert/WIS2-GlobalBroker-Redundancy)|GB reference implementation|GB|
