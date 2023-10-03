@@ -6,8 +6,12 @@
 
 # Documentation
 - [Draft Manual on WIS Vol. 2](https://wmoomm.sharepoint.com/:b:/s/wmocpdb/Ecznd0xuFBJDo8eNqWU-yigB9HUiZ56FkqMH1aLLNtG98g?e=AFk4rQ)
-- [Draft Guidance on technical specifications to WIS 2.0](https://wmoomm.sharepoint.com/:b:/s/wmocpdb/Edkm8sSYZvNEo9Ws1vXKyXgB1kwxvFHYTm3jcghTAOr_bA?e=T53JhC)
-- [WIS2 box documentation](https://docs.wis2box.wis.wmo.int/en/latest/)
+- [Draft Guidance on technical specifications to WIS2](https://wmo-im.github.io/wis2-guide)
+  - [Source](https://github.com/wmo-im/wis2-guide)
+- [Draft Guidance on transition from GTS to WIS2](https://wmo-im.github.io/wis2-transition-guide)
+  - [Source](https://github.com/wmo-im/wis2-transition-guide)
+
+- [wis2box documentation](https://docs.wis2box.wis.wmo.int/en/latest)
 
 # Architecture
 
