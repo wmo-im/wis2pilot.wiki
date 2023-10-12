@@ -42,9 +42,9 @@
 
 | Component | WP | URL | Contact | Notes |
 |-----------|----|-----|---------|-------|
-|Global Discovery Catalogue | WP3   |   https://api.weather.gc.ca/collections/wis2-discovery-metadata  | @tomkralidis        |       |
+|Global Discovery Catalogue | WP3   |   https://api.weather.gc.ca/collections/wis2-discovery-metadata  | @tomkralidis        | both machine API and UI       |
 |Replay API | TBD   |   https://api.weather.gc.ca/collections/wis2-notification-messages  | @tomkralidis        |       |
-|Global Discovery Catalogue           |WP3    |https://gdc.wis.cma.cn/api/collections/wis2-discovery-metadata     |    xuelei     |       |
+|Global Discovery Catalogue           |WP3    |https://gdc.wis.cma.cn/api/collections/wis2-discovery-metadata     |    xuelei     | UI available at https://gdc.wis.cma.cn/collections/wis2-discovery-metadata       |
 |Global Broker           |WP1    | mqtt://everyone:everyone@globalbroker.meteo.fr:8883    | @golfvert        |       |
 |Global Broker           |WP1    | mqtt://everyone:everyone@gb.wis.cma.cn:8883    | xuelei        |       |
 
