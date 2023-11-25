@@ -65,6 +65,7 @@
 | [pyoscar](https://github.com/wmo-cop/pyoscar)|Station metadata management|WIGOS WMDR||
 | [pywcmp](https://github.com/wmo-im/pywcmp)|Discovery metadata validation, KPIs|WCMP2|GDC|
 | [pywis-pubsub](https://github.com/wmo-im/pywis-pubsub) | Publish, Subscribe, Download | MQTT, GeoJSON |Node,GB,GC|
+| [pywis-topics](https://github.com/wmo-im/pywis-topics) | Publish, Subscribe | MQTT|WTH|
 | [pywiscat](https://github.com/wmo-im/pywiscat)|WIS2 GDC client, KPIs|WCMP2|GDC|
 | [synop2bufr](https://github.com/wmo-im/synop2bufr) |Encoder|SYNOP,BUFR ||
 | [wis2box](https://docs.wis2box.wis.wmo.int)|WIS2 Node reference implementation|WIS2 core (all)|Node,GB,GC,GDC|
