@@ -25,13 +25,13 @@
   - [working area](https://github.com/wmo-im/wcmp2)
   - [codelists](https://github.com/wmo-im/wcmp2-codelists)
   - KPIs (TBD)
-- WIS2 Topic hierarchy (WTH)
+- WIS2 Topic Hierarchy (WTH)
   - [codelists](https://github.com/wmo-im/wis2-topic-hierarchy/tree/main/topic-hierarchy)
   - [working area](https://github.com/wmo-im/wis2-topic-hierarchy)
-- WIS2 Notification message (WNM)
+- WIS2 Notification Message (WNM)
   - [document (DRAFT)](https://wmo-im.github.io/wis2-notification-message)
   - [working area](https://github.com/wmo-im/wis2-notification-message)
-- WIS2 Pilot phase Specifications
+- WIS2 Pilot phase specifications
   - [[WIS2 Node specifications|Technical-Specifications-for-WIS-2-Nodes-for-the-WIS-2-pilot-phase]]
   - [[WIS2 Infrastructure Node specifications|Technical-Specifications-for-WIS-2-Global-Infrastructure-Nodes-for-the-WIS-2-pilot-phase]]
   - [[WIS2 User specifications|Technical-Specifications-for-WIS-2-Users-for-the-WIS-2-pilot-phase]]
